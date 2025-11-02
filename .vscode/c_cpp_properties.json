@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "name": "PROS Project",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "d:\\VEXProjects\\EZ-Template-Example-Project-v3.0.0\\include",
+        "d:\\VEXProjects\\High Stakes\\EZ-Template-Example-Project-v3.0.0\\include",
+        "d:\\VEXProjects\\Push Back\\EZ-Template-Example-Project-v3.0.0\\include"
+      ],
+      "defines": [
+        "_DEBUG",
+        "UNICODE",
+        "_UNICODE"
+      ],
+      "compilerPath": "C:\\Program Files\\PROS\\toolchain\\usr\\bin\\arm-none-eabi-g++",
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++20",
+      "intelliSenseMode": "gcc-arm",
+      "compileCommands": "d:\\VEXProjects\\EZ-Template-Example-Project-v3.0.0\\compile_commands.json",
+      "browse": {
+        "path": [
+          "d:\\VEXProjects\\Push Back\\EZ-Template-Example-Project-v3.0.0"
+        ],
+        "limitSymbolsToIncludedHeaders": true,
+        "databaseFilename": ""
+      }
+    }
+  ],
+  "version": 4
+}
